@@ -36,6 +36,8 @@
   }
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
   h1 { font-size: 16px; margin: 0; }
+  .version { font-size: 11px; font-weight: 600; color: #fff; background: var(--accent); padding: 1px 6px; border-radius: 4px; vertical-align: middle; }
+  #result-section { border-color: var(--accent); border-width: 2px; }
   .status { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
   .status[data-state="connected"] { color: var(--ok); border-color: currentColor; }
   .status[data-state="standalone"] { color: var(--warn); border-color: currentColor; }
@@ -52,11 +54,11 @@
 </head>
 <body>
 <header>
-  <h1>MCP App externo</h1>
+  <h1>MCP App externo <span class="version">v2</span></h1>
   <span id="status" class="status" data-state="waiting">aguardando o host</span>
 </header>
 
-<section>
+<section id="result-section">
   <h2>Saída do flow (structuredContent)</h2>
   <div id="result"><p class="empty">Nenhum resultado recebido ainda.</p></div>
 </section>
@@ -81,7 +83,7 @@
   <pre id="log"></pre>
 </details>
 
-<footer>Servido de fora do Data Hub, por URL.</footer>
+<footer>Servido de fora do Data Hub, por URL. Versão 2, publicada pela Vercel a partir do GitHub.</footer>
 
 <script>
 (() => {
