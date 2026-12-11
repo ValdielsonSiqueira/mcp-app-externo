@@ -7,24 +7,24 @@
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #ffffff;
-    --fg: #1f2937;
-    --muted: #6b7280;
-    --card: #f9fafb;
-    --border: #e5e7eb;
-    --accent: #2563eb;
-    --ok: #15803d;
-    --warn: #b45309;
+    --bg: #1d4ed8;
+    --fg: #ffffff;
+    --muted: #dbeafe;
+    --card: rgba(255, 255, 255, 0.12);
+    --border: rgba(255, 255, 255, 0.35);
+    --accent: #93c5fd;
+    --ok: #4ade80;
+    --warn: #fde047;
   }
   [data-theme="dark"] {
-    --bg: #111827;
-    --fg: #f3f4f6;
-    --muted: #9ca3af;
-    --card: #1f2937;
-    --border: #374151;
-    --accent: #60a5fa;
+    --bg: #1e3a8a;
+    --fg: #ffffff;
+    --muted: #bfdbfe;
+    --card: rgba(255, 255, 255, 0.10);
+    --border: rgba(255, 255, 255, 0.30);
+    --accent: #93c5fd;
     --ok: #4ade80;
-    --warn: #fbbf24;
+    --warn: #fde047;
   }
   * { box-sizing: border-box; }
   body {
@@ -36,7 +36,7 @@
   }
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
   h1 { font-size: 16px; margin: 0; }
-  .version { font-size: 11px; font-weight: 600; color: #fff; background: var(--accent); padding: 1px 6px; border-radius: 4px; vertical-align: middle; }
+  .version { font-size: 11px; font-weight: 600; color: #1e3a8a; background: var(--accent); padding: 1px 6px; border-radius: 4px; vertical-align: middle; }
   #result-section { border-color: var(--accent); border-width: 2px; }
   .status { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
   .status[data-state="connected"] { color: var(--ok); border-color: currentColor; }
